@@ -762,9 +762,9 @@ function setupVideoPage() {
         const btn = document.getElementById('video-pay-btn');
         if (btn && btn.style.display === 'none') {
             btn.style.display = 'block';
-            console.log("[Fallback] Botão liberado forçadamente aos 15s.");
+            console.log("[Fallback] Botão liberado forçadamente aos 5s.");
         }
-    }, 15000);
+    }, 5000);
 
     // Integração Real com Panda Video (Atraso atrelado ao TEMPO DE TELA)
     window.pandascript = window.pandascript || [];
